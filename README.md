@@ -398,6 +398,7 @@ Look: The unified visual baseline of a piece—covering style, color, and lighti
 - Text Relevance: [CLIP-Score](https://arxiv.org/abs/2104.08718), [BLIP-Score](http://arxiv.org/abs/2201.12086), [GmeScore](https://github.com/PKU-YuanGroup/OpenS2V-Nexus)
 - Subject Consistency: [FaceSim](https://github.com/deepinsight/insightface), [FaceSim-Cur](https://github.com/PKU-YuanGroup/ConsisID), [NexusScore](https://github.com/PKU-YuanGroup/OpenS2V-Nexus)
 - Subject Naturalness: [NaturalScore](https://github.com/PKU-YuanGroup/OpenS2V-Nexus)
+- Multi-Dimensional & Physical Consistency: [VideoScore2](https://github.com/TIGER-AI-Lab/VideoScore2/) ([Paper](https://arxiv.org/abs/2509.22799))
 
 ## 👍 Acknowledgement
 
